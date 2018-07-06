@@ -15,7 +15,7 @@ All you need to know is the [Object-Oriented Programming](https://www.wikiwand.c
 In order to use Pencil.js, you need to request it. There's two available options:
  * Add it to your page with a `<script>` tag (via a CDN)
    * pros: easy to set up
-   * cons: heavier, rely on third party, use namespace
+   * cons: heavier, rely on a host, use namespace
  * Use NPM 
    * pros: modularity
    * cons: rely on a bundler
@@ -23,6 +23,7 @@ In order to use Pencil.js, you need to request it. There's two available options
 ### CDN
 
 This is the easiest way recommended for small project. Just add a `<script>` tag right before the closing `</body>` tag.
+You can choose between two host according to you preferences (or just pick one randomly).
 
 ```html
 	<!-- ... -->
@@ -39,7 +40,7 @@ This is the easiest way recommended for small project. Just add a `<script>` tag
 
 ### NPM
 
-A bit more trickier, but give more options and freedom. For it, you need to have [Node.js](https://nodejs.org) installed on you machine. Node comes with [NPM](https://www.npmjs.com/) which is a package manager and allow you to download Pencil.js.
+A bit more trickier, but give more options and freedom. For it, you need to have [Node.js](https://nodejs.org) installed on you machine. Node comes with [NPM](https://www.npmjs.com/) which is a package manager which allow you to download Pencil.js.
 
 In your project directory, execute the command:
 
@@ -52,3 +53,5 @@ import Pencil from "pencil.js";
 
 // Your code goes here !
 ```
+
+You then need to bundle it to use it on front-end. The easiest solution today is [Webpack](https://webpack.js.org/).
