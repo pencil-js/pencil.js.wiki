@@ -1,4 +1,6 @@
-# Basic usage
+# Useful advice
+
+## Basic example
 
 This code produce a black triangle at the center of the page.
 
