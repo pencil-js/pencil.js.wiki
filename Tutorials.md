@@ -1,6 +1,6 @@
 # How to start ?
 
 * [Installation](installation)
-* [Step by step]()
+* [How to start](how-to-start)
 * [Advice](advice)
 * [FAQ](faq)
