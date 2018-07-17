@@ -1,4 +1,4 @@
-# How to start
+# How to install Pencil.js for you own project ?
 
 Hi, I bet you have a computer, an Internet connexion and some basics development skills.
 
@@ -8,7 +8,7 @@ If I'm right and you have no idea where to start, this page is made for you.
 
 This project is a Javascript drawing library. It allow you to easily draw on a web page with very little knowledge.
 
-All you need to know is the [Object-Oriented Programming](https://www.wikiwand.com/en/Object-oriented_programming) (OOP). In the case this confuse you as well, but you want to learn, I can mentor you on [CodeMentor](https://www.codementor.io/guillaumemartigny).
+All you need to know is the [Object-Oriented Programming](https://www.wikiwand.com/en/Object-oriented_programming) (OOP). 
 
 ## Installation
 
