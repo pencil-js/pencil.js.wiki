@@ -2,5 +2,5 @@
 
 * [Installation](installation)
 * [Step by step]()
-* [Advice]()
-* [FAQ]()
+* [Advice](advice)
+* [FAQ](faq)
