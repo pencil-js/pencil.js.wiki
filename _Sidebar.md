@@ -1,6 +1,6 @@
 * [Home](./)
   * [Tutorials](tutorials)
     * [Installation](installation)
-    * [How to start]()
+    * [How to start](how-to-start)
     * [Advice](advice)
     * [FAQ](faq)
