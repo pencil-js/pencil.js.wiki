@@ -1,4 +1,4 @@
-# How to start ?
+# First steps
 
 You should now have Pencil.js installed and ready to go, but unsure what to do.
 
