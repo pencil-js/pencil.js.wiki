@@ -1,4 +1,4 @@
-# How to start ?
+# Where to go
 
 * [Installation](installation)
 * [How to start](how-to-start)
