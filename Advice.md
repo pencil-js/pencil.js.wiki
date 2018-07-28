@@ -28,20 +28,23 @@ Every times you need to define a position, you have 3 options:
  - Array of two items `[x, y]`
  - Object with optional x and y value `{x: x, y: y}`
 
-## Drawing options
+## Events
 
-Many options are available and can be change on the fly. Here's a non exhaustive list:
- - Container:
-   - opacity
-   - rotation
-   - zIndex
- - Component:
-   - fill
-   - stroke
-   - cursor
- - Text
-   - font
-   - align
-   - bold
-   - italic
+All classes are event-emitter and event-listener. Therefore, you can easily trigger function to specific event on a component. Simply use the `on` function.
 
+Events names are registered in enums within the corresponding class.
+
+```js
+const circle = new Circle();
+circle.on(Circle.events.draw, () => console.log("I'm drawn"))
+	.on(MouseEvent.events.click, () => console.log("I'm clicked"));
+```
+
+Events bubble, which mean that something happening to a child is also triggered to its parents. Sometimes, you could want to prevent this behavior. In those cases, add a third parameter at `true` to the `on` function.
+
+```js
+const scene = new Scene();
+scene.on(Scene.events.draw, () => console.log("The scene is drawn"), true);
+```
+
+In this example, without the third parameter, the `log` callback would be called for each child of the scene and impair performances.
